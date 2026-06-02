@@ -96,7 +96,6 @@ button, input {
   background-color: rgba(251, 249, 244, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-b: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 
@@ -309,6 +308,25 @@ button, input {
 }
 
 /* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 10px;
+  border: 2px solid var(--background);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--muted-text);
+}
+
 .chat-viewport::-webkit-scrollbar {
   width: 6px;
 }
